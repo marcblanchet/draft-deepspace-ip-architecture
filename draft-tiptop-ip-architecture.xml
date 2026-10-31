@@ -7,10 +7,10 @@
 <!ENTITY nbhy "&#8209;">
 <!ENTITY wj "&#8288;">
 ]>
-<rfc xmlns:xi="http://www.w3.org/2001/XInclude" category="info" docName="draft-ietf-tiptop-ip-architecture-02" ipr="trust200902" obsoletes="" updates="" submissionType="IETF" xml:lang="en" version="3">
+<rfc xmlns:xi="http://www.w3.org/2001/XInclude" category="info" docName="draft-ietf-tiptop-ip-architecture-03" ipr="trust200902" obsoletes="" updates="" submissionType="IETF" xml:lang="en" version="3">
   <front>
     <title abbrev="IP in Deep Space">An Architecture for IP in Deep Space</title>
-    <seriesInfo name="Internet-Draft" value="draft-ietf-tiptop-ip-architecture-02"/>
+    <seriesInfo name="Internet-Draft" value="draft-ietf-tiptop-ip-architecture-03"/>
     <author fullname="Marc Blanchet" initials="MB">
       <organization>Viagenie</organization>
       <address>
@@ -350,8 +350,8 @@
       should be managed based on Regional Internet Registry (RIR) 
       policies that encourage aggregation.  
       Deep space service providers should use prefixes
-      assigned via the appropriate RIR(s).  Potential approaches are discussed in more detail in <xref
-          target="I-D.li-tiptop-address-space"/> and <xref target="I-D.kumari-tiptop-address-space"/>.
+      assigned via the appropriate RIR(s).  A potential approach is discussed in more detail in <xref
+          target="I-D.limarsjenwar-tiptop-address-space"/>.
     </t>
       </section>
       <section title="Routing">
@@ -837,8 +837,7 @@ incorporate/enable in future interplanetary transport stacks.
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-netconf-over-quic.xml"/>
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-schc-architecture.xml"/>
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-tvr-schedule-yang.xml"/>
-	<xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.li-tiptop-address-space.xml"/>
-	<xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.kumari-tiptop-address-space.xml"/>
+	<xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.limarsjenwar-tiptop-address-space.xml"/>
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.many-deepspace-ip-assessment.xml"/>
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-tiptop-usecase.xml"/>
         <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.many-tiptop-quic-profile.xml"/>
